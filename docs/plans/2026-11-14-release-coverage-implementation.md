@@ -1,6 +1,6 @@
 # Release-script coverage implementation plan
 
-Use subagent-driven development with GPT-6.1 SOL xhigh implementation and independent Astra high review. This continues the already authorized foundation scope.
+Delegate each task to an implementation agent using GPT-6.1 SOL at xhigh and have a separate reviewer using Astra at high review the result. This continues the already authorized foundation scope.
 
 Spec: [Release coverage](../specs/2026-11-14-release-coverage-design.md).
 
